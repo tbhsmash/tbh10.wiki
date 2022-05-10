@@ -29,3 +29,26 @@ _This is Italic_
 ***
 This is a Horizontal Rule
 
+<details>
+  <summary>This is a collapsible section</summary>
+  
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+</details>
+
+To use an image from Google Drive, reform the link from something like
+
+`https://drive.google.com/file/d/[long string of characters for the image id]/view?usp=sharing` to 
+
+`https://drive.google.com/uc?export=view&id=[long string of characters for the image id]`
+
+To resize an image, use an img tag instead of the markdown text like 
+
+`<img src="https://drive.google.com/uc?export=view&id=1on6zxsbWGLlfDxiuGPrms8ELsTxrYxPU" width="100">`
+
+<img src="https://drive.google.com/uc?export=view&id=1on6zxsbWGLlfDxiuGPrms8ELsTxrYxPU" width="100">
+
+For more information, check out the [GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github) or the [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
